@@ -82,6 +82,7 @@ This list is inspired by [@sindresorhus/awesome](https://github.com/sindresorhus
 This section covers AI technologies tailored for specific domains.
 
 - [BioBERT](https://github.com/dmis-lab/biobert) - Biomedical language representation model.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Multilingual health reference portal (15 languages) with 60 free clinical calculators, 52 evidence-based health quizzes, 5 installable AI Agent Skills (`SKILL.md`), and a zero-auth Remote MCP server (`https://healthvietnam.com/mcp`, 12 read-only medical and BHYT directory tools; educational reference only, Zero-PHI).
 - [MedPy](https://loli.github.io/medpy/) - Medical image processing library.
 - [spaCy for Legal Text](https://github.com/nitishgupta/nlp_legal) - NLP for legal documents.
 - [SpeechBrain](https://speechbrain.github.io/) - Speech technologies toolkit.
